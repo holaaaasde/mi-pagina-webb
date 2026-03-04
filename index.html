@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #ddd;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            margin: 10px;
+            text-decoration: none;
+            color: darkblue;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bienvenido a mi página web</h1>
+    <p>Sitio creado con HTML5 y CSS3</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#contacto">Contacto</a>
+    <a href="https://www.google.com" target="_blank">Google</a>
+</nav>
+
+<main>
+    <section id="inicio">
+        <h2>Inicio</h2>
+        <p>Esta es mi primera página usando HTML5 y CSS3 de forma estructurada.</p>
+
+        <!-- Imagen que SIEMPRE carga -->
+        <img src="https://picsum.photos/400/200"
+             alt="Imagen de ejemplo de página web">
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Puedes contactarme en cualquier momento.</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Mi Sitio Web</p>
+</footer>
+
+</body>
+</html>
